@@ -1,6 +1,7 @@
 package liveCoding.stream.task;
 
 import java.util.*;
+import java.util.concurrent.CompletableFuture;
 import java.util.stream.Collectors;
 import java.util.stream.StreamSupport;
 
@@ -45,6 +46,8 @@ public class MainTask {
                 .distinct()
                 .sorted()
                 .collect(Collectors.joining()));
+        //todo Баловался 
+//        CompletableFuture<Transaction> completableFuture = CompletableFuture.completedFuture();
 
         System.out.println("Transactions: 5");
         System.out.println(transactions.stream()
