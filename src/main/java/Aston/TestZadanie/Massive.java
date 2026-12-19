@@ -15,7 +15,7 @@ public class Massive {
         int min = Integer.MAX_VALUE;
         for (int i = 0; i < 5; i++) {
             for (int j = 4 - i; true; ) {
-                if (min > mass[i][j]) {
+                if (min > mass[i][j] && j != i) {
                     min = mass[i][j];
                 }
                 break;
